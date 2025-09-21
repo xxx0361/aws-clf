@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "AWS CLF学習記録",
+  "version": "1.0",
+  "description": "CloudTechでの学習時間を自動記録してGitに保存",
+
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+
+  "host_permissions": [
+    "https://kws-cloud-tech.com/*"
+  ],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["https://kws-cloud-tech.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
