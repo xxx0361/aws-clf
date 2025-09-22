@@ -23,5 +23,10 @@
       "js": ["content.js"],
       "run_at": "document_start"
     }
-  ]
+  ],
+
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "AWS CLF学習記録"
+  }
 }
